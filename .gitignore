@@ -1,0 +1,18 @@
+# Godot 4
+.godot/
+/android/
+*.tmp
+
+# Eksport gry
+/build/
+
+# Dane lokalne i sekrety
+.env
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# System
+.DS_Store
+Thumbs.db
